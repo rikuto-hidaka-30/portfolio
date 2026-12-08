@@ -1,18 +1,18 @@
 <!DOCTYPE html>
 <html lang="ja">
+
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport"
-    content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
 
-  <title>AIジェスチャー認識</title>
+  <title>AIじゃんけんゲーム</title>
 
   <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-  <h1>AIジェスチャー認識</h1>
+  <h1>AIじゃんけんゲーム</h1>
 
   <p>カメラに手を映してください。</p>
 
@@ -26,7 +26,51 @@
   <button id="start">カメラ起動</button>
   <button id="stop">カメラ停止</button>
 
+  <section id="game">
+
+    <h2>AIじゃんけんゲーム</h2>
+
+    <div class="battle">
+
+      <div>
+        <h3>PLAYER</h3>
+        <p id="playerHand">未選択</p>
+      </div>
+
+      <div>
+        <h3>COMPUTER</h3>
+        <p id="computerHand">未選択</p>
+      </div>
+
+    </div>
+
+    <button id="battleButton">じゃんけんポン！</button>
+
+    <h2 id="battleResult">対戦待ち</h2>
+
+    <div class="scores">
+      <p>勝ち：<span id="winCount">0</span></p>
+      <p>負け：<span id="loseCount">0</span></p>
+      <p>あいこ：<span id="drawCount">0</span></p>
+    </div>
+
+    <button id="resetScore">スコアリセット</button>
+
+  </section>
+
+  <section id="testMode">
+
+    <h3>PC用テストモード</h3>
+
+    <button id="testRock">✊ グー</button>
+    <button id="testScissors">✌️ チョキ</button>
+    <button id="testPaper">✋ パー</button>
+
+  </section>
+
+
   <script type="module" src="script.js"></script>
 
 </body>
+
 </html>
